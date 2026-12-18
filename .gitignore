@@ -1,0 +1,27 @@
+*.class
+
+# Package Files #
+*.jar
+*.war
+*.ear
+
+# maven
+/target
+
+# various other potential build files
+/build
+/bin
+/dist
+/manifest.mf
+
+#Linux files
+/.directory
+
+#IDE-generated files
+/nbactions.xml
+/.idea
+*.iml
+/.project
+/.classpath
+/.settings
+dependency-reduced-pom.xml
